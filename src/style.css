@@ -1,0 +1,48 @@
+:root {
+	--bg: #0d0f12;
+	--surface: #111418;
+	--surface-2: #14181d;
+	--border: #242a33;
+	--text: #e7ecf3;
+	--muted: #9aa7b7;
+	--primary: #2563eb;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	background: radial-gradient(1200px 800px at 20% -20%, #1a202a, transparent),
+		radial-gradient(1200px 800px at 100% 0%, #1b2330, transparent), var(--bg);
+	color: var(--text);
+	font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue,
+		Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+}
+
+input,
+button {
+	color: inherit;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+@media (max-width: 600px) {
+	.container {
+		padding: 12px;
+	}
+}
+
+
